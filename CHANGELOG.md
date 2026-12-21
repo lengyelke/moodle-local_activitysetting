@@ -1,5 +1,20 @@
 # Changelog
 
+## v1.4.2 [unknown date]
+
+### Added
+
+- More Behat tests
+
+### Fixed
+
+- Tag entity had a missing JOIN, so the order of the columns was not truly flexible
+  - Fix tag join ordering in `Assignment` report source
+  - Fix tag join ordering in `Forum` report source
+  - Fix tag join ordering in `Quiz` report source
+  - Fix tag join ordering in `SCORM` report source
+  - Fix tag join ordering in `Course Modules` report source
+
 ## v1.4.1 [2026-11-29]
 
 ### Added
