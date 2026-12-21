@@ -52,10 +52,10 @@ Feature: Basic tests for Activity Setting Report
       | Report source         | Assignment Settings |
       | Include default setup | 0                    |
     And I click on "Save" "button" in the "New report" "dialogue"
-    And I set the field "Search" in the "[data-region=sidebar-menu]" "css_element" to "Tag name with badge"
-    Then I should see "Tag name with badge" in the "[data-region=sidebar-menu]" "css_element"
-    And I click on "Add column 'Tag name with badge'" "link"
-    And I should see "Tag name with badge" in the "reportbuilder-table" "table"
+    And I set the field "Search" in the "[data-region=sidebar-menu]" "css_element" to "Tag name with link"
+    Then I should see "Tag name with link" in the "[data-region=sidebar-menu]" "css_element"
+    And I click on "Add column 'Tag name with link'" "link"
+    And I should see "Tag name with link" in the "reportbuilder-table" "table"
 
   @javascript
   Scenario: Add a tag column from Forum datasource
@@ -68,10 +68,10 @@ Feature: Basic tests for Activity Setting Report
       | Report source         | Forum Settings |
       | Include default setup | 0                    |
     And I click on "Save" "button" in the "New report" "dialogue"
-    And I set the field "Search" in the "[data-region=sidebar-menu]" "css_element" to "Tag name with badge"
-    Then I should see "Tag name with badge" in the "[data-region=sidebar-menu]" "css_element"
-    And I click on "Add column 'Tag name with badge'" "link"
-    And I should see "Tag name with badge" in the "reportbuilder-table" "table"
+    And I set the field "Search" in the "[data-region=sidebar-menu]" "css_element" to "Tag name with link"
+    Then I should see "Tag name with link" in the "[data-region=sidebar-menu]" "css_element"
+    And I click on "Add column 'Tag name with link'" "link"
+    And I should see "Tag name with link" in the "reportbuilder-table" "table"
 
   @javascript
   Scenario: Add a tag column from Quiz datasource
