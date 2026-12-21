@@ -119,6 +119,7 @@ class course_modules extends datasource {
         $this->add_entity($gradecategoryentity->add_join($gradecategoryjoin));
 
         $tagentity = new tag();
+        $tagentity->add_joins($coursemoduleentity->get_joins());
         $this->add_entity($tagentity->add_joins(
             $tagentity->get_tag_joins('core', 'course_modules', "{$coursemodulealias}.id")
         ));
