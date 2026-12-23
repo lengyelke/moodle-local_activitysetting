@@ -16,7 +16,7 @@ Feature: Basic tests for Activity Setting Report
     When I navigate to "Reports > Report builder > Custom reports" in site administration
     And I click on "New report" "button"
     And I set the following fields in the "New report" "dialogue" to these values:
-      | Name                  | Gradebook category report |
+      | Name                  | Gradebook category report   |
       | Report source         | Gradebook Category Settings |
       | Include default setup | 1                           |
     And I click on "Save" "button" in the "New report" "dialogue"
@@ -32,7 +32,7 @@ Feature: Basic tests for Activity Setting Report
     When I navigate to "Reports > Report builder > Custom reports" in site administration
     And I click on "New report" "button"
     And I set the following fields in the "New report" "dialogue" to these values:
-      | Name                  | Course module report |
+      | Name                  | Course module report   |
       | Report source         | Course Module Settings |
       | Include default setup | 0                      |
     And I click on "Save" "button" in the "New report" "dialogue"
@@ -49,8 +49,8 @@ Feature: Basic tests for Activity Setting Report
     And I click on "New report" "button"
     And I set the following fields in the "New report" "dialogue" to these values:
       | Name                  | Assignment tags report |
-      | Report source         | Assignment Settings |
-      | Include default setup | 0                    |
+      | Report source         | Assignment Settings    |
+      | Include default setup | 0                      |
     And I click on "Save" "button" in the "New report" "dialogue"
     And I set the field "Search" in the "[data-region=sidebar-menu]" "css_element" to "Tag name with link"
     Then I should see "Tag name with link" in the "[data-region=sidebar-menu]" "css_element"
@@ -65,8 +65,8 @@ Feature: Basic tests for Activity Setting Report
     And I click on "New report" "button"
     And I set the following fields in the "New report" "dialogue" to these values:
       | Name                  | Forum tags report |
-      | Report source         | Forum Settings |
-      | Include default setup | 0                    |
+      | Report source         | Forum Settings    |
+      | Include default setup | 0                 |
     And I click on "Save" "button" in the "New report" "dialogue"
     And I set the field "Search" in the "[data-region=sidebar-menu]" "css_element" to "Tag name with link"
     Then I should see "Tag name with link" in the "[data-region=sidebar-menu]" "css_element"
@@ -81,8 +81,8 @@ Feature: Basic tests for Activity Setting Report
     And I click on "New report" "button"
     And I set the following fields in the "New report" "dialogue" to these values:
       | Name                  | Quiz tags report |
-      | Report source         | Quiz Settings |
-      | Include default setup | 0                    |
+      | Report source         | Quiz Settings    |
+      | Include default setup | 0                |
     And I click on "Save" "button" in the "New report" "dialogue"
     And I set the field "Search" in the "[data-region=sidebar-menu]" "css_element" to "Tag name with link"
     Then I should see "Tag name with link" in the "[data-region=sidebar-menu]" "css_element"
@@ -97,8 +97,8 @@ Feature: Basic tests for Activity Setting Report
     And I click on "New report" "button"
     And I set the following fields in the "New report" "dialogue" to these values:
       | Name                  | SCORM tags report |
-      | Report source         | SCORM Settings |
-      | Include default setup | 0                    |
+      | Report source         | SCORM Settings    |
+      | Include default setup | 0                 |
     And I click on "Save" "button" in the "New report" "dialogue"
     And I set the field "Search" in the "[data-region=sidebar-menu]" "css_element" to "Tag description"
     Then I should see "Tag description" in the "[data-region=sidebar-menu]" "css_element"
@@ -113,8 +113,8 @@ Feature: Basic tests for Activity Setting Report
     And I click on "New report" "button"
     And I set the following fields in the "New report" "dialogue" to these values:
       | Name                  | Assignment name with link |
-      | Report source         | Assignment Settings |
-      | Include default setup | 0                    |
+      | Report source         | Assignment Settings       |
+      | Include default setup | 0                         |
     And I click on "Save" "button" in the "New report" "dialogue"
     And I set the field "Search" in the "[data-region=sidebar-menu]" "css_element" to "Assignment Name with Link"
     Then I should see "Assignment Name with Link" in the "[data-region=sidebar-menu]" "css_element"
@@ -129,7 +129,7 @@ Feature: Basic tests for Activity Setting Report
     And I click on "New report" "button"
     And I set the following fields in the "New report" "dialogue" to these values:
       | Name                  | Forum name with link |
-      | Report source         | Forum Settings |
+      | Report source         | Forum Settings       |
       | Include default setup | 0                    |
     And I click on "Save" "button" in the "New report" "dialogue"
     And I set the field "Search" in the "[data-region=sidebar-menu]" "css_element" to "Forum Name with Link"
@@ -145,8 +145,8 @@ Feature: Basic tests for Activity Setting Report
     And I click on "New report" "button"
     And I set the following fields in the "New report" "dialogue" to these values:
       | Name                  | Quiz name with link |
-      | Report source         | Quiz Settings |
-      | Include default setup | 0                    |
+      | Report source         | Quiz Settings       |
+      | Include default setup | 0                   |
     And I click on "Save" "button" in the "New report" "dialogue"
     And I set the field "Search" in the "[data-region=sidebar-menu]" "css_element" to "Quiz Name with Link"
     Then I should see "Quiz Name with Link" in the "[data-region=sidebar-menu]" "css_element"
@@ -161,7 +161,7 @@ Feature: Basic tests for Activity Setting Report
     And I click on "New report" "button"
     And I set the following fields in the "New report" "dialogue" to these values:
       | Name                  | SCORM name with link |
-      | Report source         | SCORM Settings |
+      | Report source         | SCORM Settings       |
       | Include default setup | 0                    |
     And I click on "Save" "button" in the "New report" "dialogue"
     And I set the field "Search" in the "[data-region=sidebar-menu]" "css_element" to "SCORM Name with Link"
@@ -177,7 +177,7 @@ Feature: Basic tests for Activity Setting Report
     And I click on "New report" "button"
     And I set the following fields in the "New report" "dialogue" to these values:
       | Name                  | Quiz course category |
-      | Report source         | Quiz Settings |
+      | Report source         | Quiz Settings        |
       | Include default setup | 0                    |
     And I click on "Save" "button" in the "New report" "dialogue"
     And I set the field "Search" in the "[data-region=sidebar-menu]" "css_element" to "Category path"
@@ -197,8 +197,8 @@ Feature: Basic tests for Activity Setting Report
     And I click on "New report" "button"
     And I set the following fields in the "New report" "dialogue" to these values:
       | Name                  | Course Section Settings default |
-      | Report source         | Course Section Settings |
-      | Include default setup | 1                    |
+      | Report source         | Course Section Settings         |
+      | Include default setup | 1                               |
     And I click on "Save" "button" in the "New report" "dialogue"
     And I should see "Course full name" in the "reportbuilder-table" "table"
     And I should see "Section Name" in the "reportbuilder-table" "table"
