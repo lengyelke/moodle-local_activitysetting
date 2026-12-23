@@ -25,4 +25,3 @@ Feature: Testing forum_defaults in local_activitysetting
     And "Disable initial sorting for column 'Forum name'" "checkbox" should exist in the "#settingssorting" "css_element"
     And "Enable initial sorting for column 'Course full name'" "checkbox" should exist in the "#settingssorting" "css_element"
     And "Enable initial sorting for column 'Group mode'" "checkbox" should exist in the "#settingssorting" "css_element"
-

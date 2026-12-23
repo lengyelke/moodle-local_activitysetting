@@ -34,4 +34,3 @@ Feature: Testing assignment_defaults in local_activitysetting
     And "Enable initial sorting for column 'Grade type'" "checkbox" should exist in the "#settingssorting" "css_element"
     And "Enable initial sorting for column 'Grant attempts'" "checkbox" should exist in the "#settingssorting" "css_element"
     And "Enable initial sorting for column 'Group mode'" "checkbox" should exist in the "#settingssorting" "css_element"
-
